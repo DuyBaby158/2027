@@ -11,6 +11,10 @@ body{
 /* Tiêu đề */
 h1{
     text-align: center;
+    color: rgb(227, 108, 17);
+}
+h2{
+    text-align: center;
     color: rgb(0, 255, 13);
 }
 
@@ -39,6 +43,9 @@ h1{
     background-color: rgb(0, 255, 13);
     color: black;
 }
+#yesButton[hidden]{
+    display: none;
+}
 
 /* Nút Sắp */
 #noButton{
@@ -54,11 +61,22 @@ h1{
     text-decoration: none;
     color: black;
 }
-#meme{
+#meme2{
     position: absolute;
-    left: 60%;
+    right: 75%;
+    bottom: 8%;
     display: none;
+    z-index: 10;
 }
-#noButton:hover + #meme{
+#meme2 img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+#yesButton:hover ~ #meme2,
+#yesButton:active ~ #meme2{
+    display: block;
+}
+#meme2.is-visible{
     display: block;
 }

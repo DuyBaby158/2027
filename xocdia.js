@@ -17,15 +17,22 @@ function xuLyChuoi(input) {
     let number = parseFloat(decimalString);
 
     // 4️⃣ Nhân 15000
-    let result = number * 18000;
+    let result = number * 20000;
 
     return result;
 }
 
 send.addEventListener("click", function() {
-    const nameInput = document.getElementById("nameInput").value;   
-    var arr = nameInput.trim().split(" ");
-    if(arr[arr.length - 1] == "Dung"){
+    const nameInput = document.getElementById("nameInput").value.trim();
+
+    if (nameInput === "") {
+        numBer.textContent = "Nhớ nhập tên nhé!";
+        return;
+    }
+
+    const arr = nameInput.split(/\s+/);
+
+    if (arr[arr.length - 1] === "Thúy" || arr[arr.length - 1] === "Vũ" || arr[arr.length - 1] === "Diệu") {
         numBer.textContent = "50 ca";
     } else {
         var text = xuLyChuoi(nameInput);
