@@ -32,10 +32,6 @@ send.addEventListener("click", function() {
 
     const arr = nameInput.split(/\s+/);
 
-    if (arr[arr.length - 1] === "Thúy" || arr[arr.length - 1] === "Vũ" || arr[arr.length - 1] === "Diệu") {
         numBer.textContent = "50 ca";
-    } else {
-        var text = xuLyChuoi(nameInput);
-        numBer.innerHTML = text.toFixed(0) + " đô";
     }
-});
+);
